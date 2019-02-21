@@ -3,19 +3,19 @@
     servers: {
       1: {
         id: 1,
-        owner_id: XXX,
+        owner_id: 21,
         server_name: "Bungalow of Bloos",
         is_direct: false
       },
       2: {
         id: 2,
-        owner_id: XXX,
+        owner_id: 7,
         server_name: "direct_uid_4_7_21",
         is_direct: true
       },
       3: {
         id: 3,
-        owner_id: XXX,
+        owner_id: 4,
         server_name: "Noisy Meditation",
         is_direct: false
       }
@@ -37,10 +37,9 @@
     users: {
       4: {
         id: 4,
-        alias: ,
-        username: ,
-        pw_digest: ,
-        server_id: ,
+        alias: "Ryn",
+        username: "bakhlava",
+        curr_server_id: ,
         curr_channel_id: ,
         curr_voice_id: ,
         session_token:

@@ -1,20 +1,20 @@
 ## `Server`
 |      **column**      |      **data_type**      |      **details**      |
 | -------------------- | ----------------------- | --------------------- |
-| id                   |    int                  | not null, PK          |
-| owner_id             |    int                  |  not null, FK         |
-| server_name          | varchar(40)             |   not null, index: true, unique
-| is_direct?           |    bool                 |   not null            |
+| id                   |         integer         |     not null, PK      |
+| owner_id             |         integer         |     not null, FK      |
+| server_name          |         varchar(40)     | not null, index: true, unique
+| is_direct?           |         bool            |       not null        |
 
 index on server_name, unique: true
 
 ## `Channel`
 |      **column**      |      **data_type**      |      **details**      |
 | -------------------- | ----------------------- | --------------------- |
-| id                   |    int                  | not null, PK
-| server_id            |    int                  | not null, FK, index: true
-| channel_name         | varchar(40)             | not null, index: true, unique
-| is_text?             |    bool                 | not null
+| id                   |         integer         |     not null, PK
+| server_id            |         integer         | not null, FK, index: true
+| channel_name         |        varchar(40)      | not null, index: true, unique
+| is_text?             |           bool          |       not null
 
 index on channel_name, unique: true
 index on server_id

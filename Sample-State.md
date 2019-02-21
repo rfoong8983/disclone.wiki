@@ -38,6 +38,12 @@
         server_id: 1,
         channel_name: "Hyperbolic Time Chamber",
         is_text?: false
+      },
+      15: {
+        id: 15,
+        server_id: 2,
+        channel_name: "#General",
+        is_text?: true
       }
     },
     users: {

@@ -111,7 +111,8 @@
     }
   },
   ui: {
-    modalActive: true/false
+    modalActive: true/false,
+    loadingActive: true/false
   },
   errors: {
     login: ["Incorrect username/password combination", "Username is already taken"],

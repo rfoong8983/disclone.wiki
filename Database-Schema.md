@@ -1,20 +1,20 @@
 ## `Server`
 |      **column**      |      **data_type**      |      **details**      |
 --------------------------------------------------------------
-| id                       int              not null, PK
-| owner_id                 int              not null, FK
-| server_name           varchar(40)       not null, index: true, unique
-| is_direct?               bool             not null
+| id                   |    int                  | not null, PK
+| owner_id             |    int                  |  not null, FK
+| server_name          | varchar(40)             |   not null, index: true, unique
+| is_direct?           |    bool                 |   not null
 
 index on server_name, unique: true
 
 ## `Channel`
 |      **column**      |      **data_type**      |      **details**      |
 --------------------------------------------------------------
-| id                       int              not null, PK
-| server_id                int              not null, FK, index: true
-| channel_name          varchar(40)       not null, index: true, unique
-| is_text?                 bool             not null
+| id                   |    int                  | not null, PK
+| server_id            |    int                  | not null, FK, index: true
+| channel_name         | varchar(40)             | not null, index: true, unique
+| is_text?             |    bool                 | not null
 
 index on channel_name, unique: true
 index on server_id
@@ -22,14 +22,14 @@ index on server_id
 ## `User`
 |      **column**      |      **data_type**      |      **details**      |
 --------------------------------------------------------------
-| id                       int              not null, PK
-| alias                 varchar(40)         not null, unique
-| username              varchar(40)         not null, unique
-| pw_digest             varchar(40)         not null
-| server_id                int              FK
-| curr_channel_id          int              FK
-| curr_voice_id            int              FK
-| session_token         varchar(255)        not null
+| id                   |    int                  | not null, PK
+| alias                | varchar(40)             | not null, unique
+| username             | varchar(40)             | not null, unique
+| pw_digest            | varchar(40)             | not null
+| server_id            |    int                  | FK
+| curr_channel_id      |    int                  | FK
+| curr_voice_id        |    int                  | FK
+| session_token        | varchar(255)            | not null
 
 index on username, alias, unique: true
 index on alias, unique: true
@@ -39,21 +39,21 @@ index on session_token
 ## `Message`
 |      **column**      |      **data_type**      |      **details**      |
 --------------------------------------------------------------
-| id                       int              not null, PK
-| channel_id               int              not null, FK
-| author_id                int              not null, FK
-| body                     text             not null
-| type                  varchar(40)         not null
+| id                   |    int                  | not null, PK
+| channel_id           |    int                  | not null, FK
+| author_id            |    int                  | not null, FK
+| body                 |    text                 | not null
+| type                 | varchar(40)             | not null
 
 index on channel_id
 
 ## `Reactions`
 |      **column**      |      **data_type**      |      **details**      |
 --------------------------------------------------------------
-| id                       int              not null, PK
-| message_id               int              not null, FK
-| reactor_id               int              not null, FK
-| body                  varchar(30)
+| id                   |    int                  | not null, PK
+| message_id           |    int                  | not null, FK
+| reactor_id           |    int                  | not null, FK
+| body                 | varchar(30)             | not null
 
 index on message_id
 index on reactor_id

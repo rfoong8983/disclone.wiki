@@ -32,6 +32,12 @@
         server_id: 3,
         channel_name: "#General",
         is_text?: true
+      },
+      14: {
+        id: 14,
+        server_id: 1,
+        channel_name: "Hyperbolic Time Chamber",
+        is_text?: false
       }
     },
     users: {
@@ -39,77 +45,67 @@
         id: 4,
         alias: "Ryn",
         username: "bakhlava",
-        curr_server_id: ,
-        curr_channel_id: ,
-        curr_voice_id: ,
-        session_token:
+        curr_server_id: 1,
+        curr_text_id: 13,
+        curr_voice_id: 14
       },
       7: {
         id: 7,
-        alias: ,
-        username: ,
-        pw_digest: ,
-        server_id: ,
-        curr_channel_id: ,
-        curr_voice_id: ,
-        session_token:
+        alias: "Freelancer",
+        username: "Freelancer",
+        curr_server_id: 1,
+        curr_text_id: 13,
+        curr_voice_id: 14
       },
       21: {
         id: 21,
-        alias: ,
-        username: ,
-        pw_digest: ,
-        server_id: ,
-        curr_channel_id: ,
-        curr_voice_id: ,
-        session_token:
+        alias: "ZOTKYLE",
+        username: "ZOTKYLE",
+        curr_server_id: 1,
+        curr_text_id: 13,
+        curr_voice_id: 14
       }
     },
     messages: {
       1: {
-        id: ,
-        channel_id: ,
-        author_id: ,
-        body: ,
-        type:
+        id: 1,
+        channel_id: 13,
+        author_id: 4,
+        body: "hey anyone playing anything?",
+        type: "text"
       },
-      1: {
-        id: ,
-        channel_id: ,
-        author_id: ,
-        body: ,
-        type:
+      2: {
+        id: 2,
+        channel_id: 13,
+        author_id: 21,
+        body: "we're doing some comp",
+        type: "text"
       },
-      1: {
-        id: ,
-        channel_id: ,
-        author_id: ,
-        body: ,
-        type:
-      }  
+      3: {
+        id: 3,
+        channel_id: 13,
+        author_id: 7,
+        body: "check out the patch notes https://playoverwatch.com/en-us/news/patch-notes/pc/#patch-54983",
+        type: "text"
+      }
     },
     reactions: {
       1: {
-        id: ,
-        message_id: ,
-        reactor_id: ,
-        body: 
+        id: 1,
+        message_id: 2,
+        reactor_id: 4,
+        body: "U+1F44D"
       },
-      1: {
-        id: ,
-        message_id: ,
-        reactor_id: ,
-        body: 
-      },
-      1: {
-        id: ,
-        message_id: ,
-        reactor_id: ,
-        body: 
+      2: {
+        id: 2,
+        message_id: 3,
+        reactor_id: 4,
+        body: "U+1F44D"
       }
     }
   },
   ui: {
+    modalActive: true/false
   },
   errors: {
     login: ["Incorrect username/password combination", "Username is already taken"],

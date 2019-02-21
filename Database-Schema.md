@@ -1,16 +1,16 @@
 ## `Server`
 |      **column**      |      **data_type**      |      **details**      |
---------------------------------------------------------------
-| id                   |    int                  | not null, PK
-| owner_id             |    int                  |  not null, FK
+| -------------------- | ----------------------- | --------------------- |
+| id                   |    int                  | not null, PK          |
+| owner_id             |    int                  |  not null, FK         |
 | server_name          | varchar(40)             |   not null, index: true, unique
-| is_direct?           |    bool                 |   not null
+| is_direct?           |    bool                 |   not null            |
 
 index on server_name, unique: true
 
 ## `Channel`
 |      **column**      |      **data_type**      |      **details**      |
---------------------------------------------------------------
+| -------------------- | ----------------------- | --------------------- |
 | id                   |    int                  | not null, PK
 | server_id            |    int                  | not null, FK, index: true
 | channel_name         | varchar(40)             | not null, index: true, unique
@@ -21,7 +21,7 @@ index on server_id
 
 ## `User`
 |      **column**      |      **data_type**      |      **details**      |
---------------------------------------------------------------
+| -------------------- | ----------------------- | --------------------- |
 | id                   |    int                  | not null, PK
 | alias                | varchar(40)             | not null, unique
 | username             | varchar(40)             | not null, unique
@@ -38,7 +38,7 @@ index on session_token
 
 ## `Message`
 |      **column**      |      **data_type**      |      **details**      |
---------------------------------------------------------------
+| -------------------- | ----------------------- | --------------------- |
 | id                   |    int                  | not null, PK
 | channel_id           |    int                  | not null, FK
 | author_id            |    int                  | not null, FK
@@ -49,7 +49,7 @@ index on channel_id
 
 ## `Reactions`
 |      **column**      |      **data_type**      |      **details**      |
---------------------------------------------------------------
+| -------------------- | ----------------------- | --------------------- |
 | id                   |    int                  | not null, PK
 | message_id           |    int                  | not null, FK
 | reactor_id           |    int                  | not null, FK

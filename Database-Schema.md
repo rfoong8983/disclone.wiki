@@ -8,6 +8,7 @@
 
 index on server_name, unique: true
 
+
 ## `Channel`
 |      **column**      |      **data_type**      |      **details**      |
 | -------------------- | ----------------------- | --------------------- |
@@ -17,7 +18,9 @@ index on server_name, unique: true
 | is_text?             |           bool          |       not null
 
 index on channel_name, unique: true
+
 index on server_id
+
 
 ## `User`
 |      **column**      |      **data_type**      |      **details**      |
@@ -32,9 +35,13 @@ index on server_id
 | session_token        | varchar(255)            | not null, index: true
 
 index on username, alias, unique: true
+
 index on alias, unique: true
+
 index on server_id
+
 index on session_token
+
 
 ## `Message`
 |      **column**      |      **data_type**      |      **details**      |
@@ -47,6 +54,7 @@ index on session_token
 
 index on channel_id
 
+
 ## `Reactions`
 |      **column**      |      **data_type**      |      **details**      |
 | -------------------- | ----------------------- | --------------------- |
@@ -56,4 +64,5 @@ index on channel_id
 | body                 | varchar(30)             | not null
 
 index on message_id
+
 index on reactor_id

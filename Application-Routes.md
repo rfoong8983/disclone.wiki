@@ -13,16 +13,19 @@
 
 ### `server`
 * `GET /api/servers` - return info about server, e.g., name, owner_id, server_type (public / direct)
+* `GET /api/servers` - return info about server, e.g., name, owner_id, server_type (public / direct)
 * `POST /api/servers` - create new server
 * `DELETE /api/server/:id` - unsubscribe from a server
 
 ### `channel`
 * `GET /api/channels` - return info about channel, e.g., name, server_id, channel_type (text / voice)
+* `GET /api/channels` - return info about channel, e.g., name, server_id, channel_type (text / voice)
 * `POST /api/channels` - create new server
 * `DELETE /api/server/:id` - unsubscribe from a server
 
 ### `message`
-
-### `reaction`
+* `GET /api/channels/:channel_id/messages` - nested under channels since messages belong to channels
+* `POST /api/channels/:channel_id/messages` - create new message in channel
+* `DELETE /api/channels/:channel_id/messages/:id` - delete specific message in channel
 
 # Frontend Routes

@@ -15,7 +15,6 @@ index on server_name, unique: true
 | id                   |         integer         |     not null, Primary Key
 | server_id            |         integer         | not null, Foreign Key, index: true
 | channel_name         |        varchar(40)      | not null, index: true, unique
-| is_text?             |           bool          |       not null
 
 index on channel_name, unique: true
 

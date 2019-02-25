@@ -24,26 +24,22 @@
       8: {
         id: 8,
         server_id: 1,
-        channel_name: "The Train Station",
-        is_text?: false
+        channel_name: "The Train Station"
       },
       13: {
         id: 13,
         server_id: 3,
-        channel_name: "#General",
-        is_text?: true
+        channel_name: "#General"
       },
       14: {
         id: 14,
         server_id: 1,
-        channel_name: "Hyperbolic Time Chamber",
-        is_text?: false
+        channel_name: "Hyperbolic Time Chamber"
       },
       15: {
         id: 15,
         server_id: 2,
-        channel_name: "#General",
-        is_text?: true
+        channel_name: "#General"
       }
     },
     users: {
@@ -52,24 +48,21 @@
         alias: "Ryn",
         username: "bakhlava",
         curr_server_id: 1,
-        curr_text_id: 13,
-        curr_voice_id: 14
+        curr_channel_id: 13
       },
       7: {
         id: 7,
         alias: "Freelancer",
         username: "Freelancer",
         curr_server_id: 1,
-        curr_text_id: 13,
-        curr_voice_id: 14
+        curr_channel_id: 13
       },
       21: {
         id: 21,
         alias: "ZOTKYLE",
         username: "ZOTKYLE",
         curr_server_id: 1,
-        curr_text_id: 13,
-        curr_voice_id: 14
+        curr_channel_id: 13
       }
     },
     messages: {

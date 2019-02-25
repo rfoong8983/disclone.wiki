@@ -1,8 +1,8 @@
 ## `Server`
 |      `column`      |      `data_type`      |      `details`      |
 | -------------------- | ----------------------- | --------------------- |
-| id                   |         integer         |     not null, PK      |
-| owner_id             |         integer         |     not null, FK      |
+| id                   |         integer         |     not null, Primary Key      |
+| owner_id             |         integer         |     not null, Foreign Key     |
 | server_name          |         varchar(40)     | not null, index: true, unique
 | is_direct?           |         bool            |       not null        |
 
@@ -12,8 +12,8 @@ index on server_name, unique: true
 ## `Channel`
 |      `column`      |      `data_type`      |      `details`      |
 | -------------------- | ----------------------- | --------------------- |
-| id                   |         integer         |     not null, PK
-| server_id            |         integer         | not null, FK, index: true
+| id                   |         integer         |     not null, Primary Key
+| server_id            |         integer         | not null, Foreign Key, index: true
 | channel_name         |        varchar(40)      | not null, index: true, unique
 | is_text?             |           bool          |       not null
 
@@ -25,7 +25,7 @@ index on server_id
 ## `User`
 |      `column`      |      `data_type`      |     `details`      |
 | -------------------- | ----------------------- | --------------------- |
-| id                   |    integer              | not null, PK
+| id                   |    integer              | not null, Primary Key
 | alias                | varchar(40)             | not null, index: true, unique
 | username             | varchar(40)             | not null, index: true, unique
 | pw_digest            | varchar(40)             | not null
@@ -41,9 +41,9 @@ index on session_token
 ## `Message`
 |      `column`      |      `data_type`      |      `details`      |
 | -------------------- | ----------------------- | --------------------- |
-| id                   |    integer              | not null, PK
-| channel_id           |    integer              | not null, FK, index: true
-| author_id            |    integer              | not null, FK
+| id                   |    integer              | not null, Primary Key
+| channel_id           |    integer              | not null, Foreign Key, index: true
+| author_id            |    integer              | not null, Foreign Key
 | body                 |    text                 | not null
 | type                 | varchar(40)             | not null
 
@@ -53,9 +53,9 @@ index on channel_id
 ## `Reactions`
 |      `column`      |      `data_type`      |      `details`      |
 | -------------------- | ----------------------- | --------------------- |
-| id                   |    integer              | not null, PK
-| message_id           |    integer              | not null, FK, index: true
-| reactor_id           |    integer              | not null, FK, index: true
+| id                   |    integer              | not null, Primary Key
+| message_id           |    integer              | not null, Foreign Key, index: true
+| reactor_id           |    integer              | not null, Foreign Key, index: true
 | body                 | varchar(30)             | not null
 
 index on message_id

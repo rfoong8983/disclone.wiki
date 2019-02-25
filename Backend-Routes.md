@@ -4,7 +4,8 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns user info for...
+* `GET /api/users` - returns info about multiple users
+* `GET /api/users/:id` returns info about single user; may be able to get rid of this if I have current_user available in Frontend
 * `POST /api/users` - sign up
 
 ### `session`
@@ -12,7 +13,7 @@
 * `DELETE /api/session` - sign out
 
 ### `server`
-* `GET /api/servers` - return info about server, e.g., name, owner_id, server_type (public / direct)
+* `GET /api/servers` - return info about multiple servers, e.g., name, owner_id, server_type (public / direct)
 * `POST /api/servers` - create new server
 * `DELETE /api/server/:id` - unsubscribe from a server
 

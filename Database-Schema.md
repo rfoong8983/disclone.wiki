@@ -48,16 +48,3 @@ index on session_token
 | type                 | varchar(40)             | not null
 
 index on channel_id
-
-
-## `Reactions`
-|      `column`      |      `data_type`      |      `details`      |
-| -------------------- | ----------------------- | --------------------- |
-| id                   |    integer              | not null, Primary Key
-| message_id           |    integer              | not null, Foreign Key, index: true
-| reactor_id           |    integer              | not null, Foreign Key, index: true
-| body                 | varchar(30)             | not null
-
-index on message_id
-
-index on reactor_id

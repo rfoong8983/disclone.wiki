@@ -1,5 +1,5 @@
 # MVP List
-### Disclone, a Discord clone, is a VOIP (Voice over Internet Protocol) service that allows users to create free servers and form communities around specific topics of interest.
+Disclone, a Discord clone, is a VOIP (Voice over Internet Protocol) service that allows users to create free servers and form communities around specific topics of interest.
 
 ## 1. Hosting on Heroku (02/26/19)
  

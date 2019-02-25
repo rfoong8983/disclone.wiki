@@ -27,5 +27,3 @@
 * `GET /api/channels/:channel_id/messages` - nested under channels since messages belong to channels
 * `POST /api/channels/:channel_id/messages` - create new message in channel
 * `DELETE /api/channels/:channel_id/messages/:id` - delete specific message in channel
-
-# Frontend Routes

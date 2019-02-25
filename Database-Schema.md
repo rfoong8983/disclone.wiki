@@ -1,5 +1,5 @@
 ## `Server`
-|      **column**      |      **data_type**      |      **details**      |
+|      `column`      |      `data_type`      |      `details`      |
 | -------------------- | ----------------------- | --------------------- |
 | id                   |         integer         |     not null, PK      |
 | owner_id             |         integer         |     not null, FK      |
@@ -10,7 +10,7 @@ index on server_name, unique: true
 
 
 ## `Channel`
-|      **column**      |      **data_type**      |      **details**      |
+|      `column`      |      `data_type`      |      `details`      |
 | -------------------- | ----------------------- | --------------------- |
 | id                   |         integer         |     not null, PK
 | server_id            |         integer         | not null, FK, index: true
@@ -23,7 +23,7 @@ index on server_id
 
 
 ## `User`
-|      **column**      |      **data_type**      |      **details**      |
+|      `column`      |      `data_type`      |     `details`      |
 | -------------------- | ----------------------- | --------------------- |
 | id                   |    integer              | not null, PK
 | alias                | varchar(40)             | not null, index: true, unique
@@ -44,7 +44,7 @@ index on session_token
 
 
 ## `Message`
-|      **column**      |      **data_type**      |      **details**      |
+|      `column`      |      `data_type`      |      `details`      |
 | -------------------- | ----------------------- | --------------------- |
 | id                   |    integer              | not null, PK
 | channel_id           |    integer              | not null, FK, index: true
@@ -56,7 +56,7 @@ index on channel_id
 
 
 ## `Reactions`
-|      **column**      |      **data_type**      |      **details**      |
+|      `column`      |      `data_type`      |      `details`      |
 | -------------------- | ----------------------- | --------------------- |
 | id                   |    integer              | not null, PK
 | message_id           |    integer              | not null, FK, index: true

@@ -29,16 +29,11 @@ index on server_id
 | alias                | varchar(40)             | not null, index: true, unique
 | username             | varchar(40)             | not null, index: true, unique
 | pw_digest            | varchar(40)             | not null
-| curr_server_id       |    integer              | FK, index: true
-| curr_channel_id      |    integer              | FK
-| curr_voice_id        |    integer              | FK
 | session_token        | varchar(255)            | not null, index: true
 
 index on username, alias, unique: true
 
 index on alias, unique: true
-
-index on server_id
 
 index on session_token
 

@@ -27,7 +27,8 @@
 * `POST /api/channels/:channel_id/messages` - create new message in channel
 * `DELETE /api/channels/:channel_id/messages/:id` - delete specific message in channel
 
-
+***
+***
 
 Note: only `GET` routes for multiple servers, channels, and messages included since a user will never need access to an individual unit. 
  - Accessing an individual user, server, or channel can be done so by filtering down data from API via current_user/server/channel ID's from the Frontend store. See [Sample State](https://github.com/rfoong8983/disclone/wiki/Sample-State)

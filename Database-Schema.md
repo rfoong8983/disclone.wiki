@@ -1,4 +1,4 @@
-## `Server`
+## `Servers`
 |      `column`      |      `data_type`      |      `details`      |
 | -------------------- | ----------------------- | --------------------- |
 | id                   |         integer         |     not null, Primary Key      |
@@ -6,22 +6,26 @@
 | server_name          |         varchar(40)     | not null, index: true, unique
 | is_direct?           |         bool            |       not null        |
 
-index on server_name, unique: true
+Foreign Key: `owner_id` maps to `Users` table
+
+index on `server_name`, unique: true
 
 
-## `Channel`
+## `Channels`
 |      `column`      |      `data_type`      |      `details`      |
 | -------------------- | ----------------------- | --------------------- |
 | id                   |         integer         |     not null, Primary Key
 | server_id            |         integer         | not null, Foreign Key, index: true
 | channel_name         |        varchar(40)      | not null, index: true, unique
 
-index on channel_name, unique: true
+Foreign Key: `server_id` maps to `Servers` table
 
-index on server_id
+index on `channel_name`, unique: true
+
+index on `server_id`
 
 
-## `User`
+## `Users`
 |      `column`      |      `data_type`      |     `details`      |
 | -------------------- | ----------------------- | --------------------- |
 | id                   |    integer              | not null, Primary Key
@@ -30,14 +34,14 @@ index on server_id
 | pw_digest            | varchar(40)             | not null
 | session_token        | varchar(255)            | not null, index: true
 
-index on username, alias, unique: true
+index on `username`, `alias`, unique: true
 
-index on alias, unique: true
+index on `alias`, unique: true
 
-index on session_token
+index on `session_token`
 
 
-## `Message`
+## `Messages`
 |      `column`      |      `data_type`      |      `details`      |
 | -------------------- | ----------------------- | --------------------- |
 | id                   |    integer              | not null, Primary Key
@@ -46,4 +50,8 @@ index on session_token
 | body                 |    text                 | not null
 | type                 | varchar(40)             | not null
 
-index on channel_id
+Foreign Key: `channel_id` maps to `Channels` table
+
+Foreign Key: `author_id` maps to `Users` table
+
+index on `channel_id`

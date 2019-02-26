@@ -7,8 +7,7 @@
 
 Foreign Key: `owner_id` maps to `Users` table
 
-index on `server_name`, unique: true
-
+index on `owner_id`, `server_name`, unique: true
 
 ## `Channels`
 |      `column`      |      `data_type`      |      `details`      |
@@ -19,10 +18,9 @@ index on `server_name`, unique: true
 
 Foreign Key: `server_id` maps to `Servers` table
 
-index on `channel_name`, unique: true
+index on `server_id`, `channel_name`, unique: true
 
-index on `server_id`
-
+index on `channel_name`
 
 ## `Users`
 |      `column`      |      `data_type`      |     `details`      |

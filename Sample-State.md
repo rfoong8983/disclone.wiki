@@ -3,13 +3,13 @@
     servers: {
       1: {
         id: 1,
-        ownerId: 21,
-        serverName: "Bungalow of Bloos"
+        ownerId: null,
+        serverName: "@me"
       },
       2: {
         id: 2,
-        ownerId: 7,
-        serverName: "@home"
+        ownerId: 21,
+        serverName: "Bungalow of Bloos"
       },
       3: {
         id: 3,
@@ -21,7 +21,7 @@
       8: {
         id: 8,
         server_id: 1,
-        channel_name: "The Train Station"
+        channel_name: "#The Train Station"
       },
       13: {
         id: 13,
@@ -31,7 +31,7 @@
       14: {
         id: 14,
         server_id: 1,
-        channel_name: "Hyperbolic Time Chamber"
+        channel_name: "#Hyperbolic Time Chamber"
       },
       15: {
         id: 15,
@@ -45,20 +45,20 @@
         alias: "Ryn",
         username: "bakhlava",
         curr_server_id: 1,
-        curr_channel_id: 13
+        curr_channel_id: null
       },
       7: {
         id: 7,
         alias: "Freelancer",
         username: "Freelancer",
-        curr_server_id: 1,
+        curr_server_id: 2,
         curr_channel_id: 13
       },
       21: {
         id: 21,
         alias: "ZOTKYLE",
         username: "ZOTKYLE",
-        curr_server_id: 1,
+        curr_server_id: 2,
         curr_channel_id: 13
       }
     },

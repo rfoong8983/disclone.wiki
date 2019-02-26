@@ -13,76 +13,67 @@
       },
       3: {
         id: 3,
-        owner_id: 4,
-        server_name: "Noisy Meditation"
+        ownerId: 4,
+        serverName: "Noisy Meditation"
       }
     },
     channels: {
       8: {
         id: 8,
-        server_id: 1,
-        channel_name: "#The Train Station"
+        serverId: 1,
+        channelName: "#The Train Station"
       },
       13: {
         id: 13,
-        server_id: 3,
-        channel_name: "#General"
+        serverId: 3,
+        channelName: "#General"
       },
       14: {
         id: 14,
-        server_id: 1,
-        channel_name: "#Hyperbolic Time Chamber"
+        serverId: 1,
+        channelName: "#Hyperbolic Time Chamber"
       },
       15: {
         id: 15,
-        server_id: 2,
-        channel_name: "#General"
+        serverId: 2,
+        channelName: "#General"
       }
     },
     users: {
       4: {
         id: 4,
         alias: "Ryn",
-        username: "bakhlava",
-        curr_server_id: 1,
-        curr_channel_id: null
+        username: "bakhlava"
       },
       7: {
         id: 7,
         alias: "Freelancer",
-        username: "Freelancer",
-        curr_server_id: 2,
-        curr_channel_id: 13
+        username: "Freelancer"
       },
       21: {
         id: 21,
         alias: "ZOTKYLE",
-        username: "ZOTKYLE",
-        curr_server_id: 2,
-        curr_channel_id: 13
+        username: "ZOTKYLE"
       }
     },
     messages: {
       1: {
         id: 1,
-        channel_id: 13,
-        author_id: 4,
-        body: "hey anyone playing anything?",
-        type: "text"
+        channelId: 13,
+        authorId: 4,
+        body: "hey anyone playing anything?"
       },
       2: {
         id: 2,
-        channel_id: 13,
-        author_id: 21,
-        body: "we're doing some comp",
-        type: "text"
+        channelId: 13,
+        authorId: 21,
+        body: "we're doing some comp"
       },
       3: {
         id: 3,
-        channel_id: 13,
-        author_id: 7,
-        body: "check out the patch notes https://playoverwatch.com/en-us/news/patch-notes/pc/#patch-54983",
-        type: "text"
+        channelId: 13,
+        authorId: 7,
+        body: "check out the patch notes https://playoverwatch.com/en-us/news/patch-notes/pc/#patch-54983"
       }
     }
   },

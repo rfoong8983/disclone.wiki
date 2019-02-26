@@ -4,7 +4,6 @@
 | id                   |         integer         |     not null, Primary Key      |
 | owner_id             |         integer         |     not null, Foreign Key     |
 | server_name          |         varchar(40)     | not null, index: true, unique
-| is_direct?           |         bool            |       not null        |
 
 Foreign Key: `owner_id` maps to `Users` table
 

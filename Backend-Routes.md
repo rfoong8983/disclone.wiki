@@ -20,12 +20,12 @@
 ### `channel`
 * `GET /api/channels` - return info about channel, e.g., name, server_id, channel_type (text / voice)
 * `POST /api/channels` - create new server
-* `DELETE /api/server/:id` - unsubscribe from a channel
+* `DELETE /api/channels/:id` - unsubscribe from a channel
 
 ### `message`
-* `GET /api/channels/:channel_id/messages` - nested under channels since messages belong to channels
-* `POST /api/channels/:channel_id/messages` - create new message in channel
-* `DELETE /api/channels/:channel_id/messages/:id` - delete specific message in channel
+* `GET /api/messages` - nested under channels since messages belong to channels
+* `POST /api/messages` - create new message in channel
+* `DELETE /api/messages/:id` - delete specific message in channel
 
 ***
 ***

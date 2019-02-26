@@ -9,9 +9,14 @@ Disclone, a Discord clone, is a VOIP (Voice over Internet Protocol) service that
  * Users can use demo-login to experience the site
  * Users can't access features (joining & creating servers, etc.) without signing in
 
-## 3. Create servers and channels (03/02/19, 3 days)
- * Logged-in users can create servers / channels
- * Users can view their servers / channels
+## 3. Create Servers and render Server Index (03/02/19, 3 days)
+ * Logged-in users can create servers
+ * Logged-in users default to their "home server"
+ * Smooth, bug-free navigation between front-end server routes
+ * Use Create function to persist new servers to back-end
+ * Use Read function to query relevant servers for logged-in user
+ * Adequate and appropriate seeds to demonstrate feature
+ * Adequate styling
 
 ## 4. Messaging in channels (03/05/19, 2 days)
  * Logged-in users can send messages to channels in their servers or direct messages via channels in their profile

@@ -9,7 +9,7 @@ Disclone, a Discord clone, is a VOIP (Voice over Internet Protocol) service that
  * Users can use demo-login to experience the site
  * Users can't access features (joining & creating servers, etc.) without signing in
 
-## 3. Create Servers and render Server Index (03/02/19, 3 days)
+## 3. Create Servers and render Server Index (03/02/19, 2 days)
  * Logged-in users can create servers
  * Logged-in users default to their "home server"
  * Smooth, bug-free navigation between front-end routes to navigate to servers
@@ -18,7 +18,7 @@ Disclone, a Discord clone, is a VOIP (Voice over Internet Protocol) service that
  * Adequate and appropriate seeds to demonstrate feature
  * Adequate styling
 
-## 4. Create channels within servers and render Channel Index for each server (03/05/19, 2 days)
+## 4. Create channels within servers and render Channel Index for each server (03/04/19, 2 days)
  * Logged-in users can create channels within servers
  * Logged-in users default to a "general channel"
  * Smooth, bug-free navigation between front-end routes to swap between channels
@@ -27,7 +27,7 @@ Disclone, a Discord clone, is a VOIP (Voice over Internet Protocol) service that
  * Adequate and appropriate seeds to demonstrate feature
  * Adequate styling
 
-## 5. Live Chat (03/08/19, 2 days)
+## 5. Live Chat (03/06/19, 2 days)
  * Logged-in users can send messages within channels
  * Smooth, bug-free navigation between front-end routes to swap between channels
  * Use Create (CRUD function) to persist new messages to back-end
@@ -35,7 +35,7 @@ Disclone, a Discord clone, is a VOIP (Voice over Internet Protocol) service that
  * Adequate and appropriate seeds to demonstrate feature
  * Adequate styling
 
-## 6. Direct Messaging (03/09/19 1 day)
+## 6. Direct Messaging (03/08/19 1 day)
  * Logged-in users can send "direct messages" within private channels in their "home server"
  * Smooth, bug-free navigation between front-end routes to swap between private channels
  * Use Create (CRUD function) to persist new messages to back-end
@@ -43,4 +43,4 @@ Disclone, a Discord clone, is a VOIP (Voice over Internet Protocol) service that
  * Adequate and appropriate seeds to demonstrate feature
  * Adequate styling
 
-## 6. Production README (03/09/19, 0.5 days)
+## 6. Production README (03/08/19, 0.5 days)

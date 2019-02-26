@@ -3,15 +3,13 @@
     servers: {
       1: {
         id: 1,
-        owner_id: 21,
-        server_name: "Bungalow of Bloos",
-        is_direct: false
+        ownerId: 21,
+        serverName: "Bungalow of Bloos"
       },
       2: {
         id: 2,
-        owner_id: 7,
-        server_name: "direct_uid_4_7_21",
-        is_direct: true
+        ownerId: 7,
+        serverName: "direct_uid_4_7_21"
       },
       3: {
         id: 3,

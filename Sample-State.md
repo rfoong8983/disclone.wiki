@@ -84,32 +84,19 @@
         body: "check out the patch notes https://playoverwatch.com/en-us/news/patch-notes/pc/#patch-54983",
         type: "text"
       }
-    },
-    reactions: {
-      1: {
-        id: 1,
-        message_id: 2,
-        reactor_id: 4,
-        body: "U+1F44D"
-      },
-      2: {
-        id: 2,
-        message_id: 3,
-        reactor_id: 4,
-        body: "U+1F44D"
-      }
     }
   },
   ui: {
     modalActive: true/false,
-    loadingActive: true/false
+    loadingActive: true/false,
+    currentServerId: 1,
+    currentChannelId: 14
   },
   errors: {
     login: ["Incorrect username/password combination", "Username is already taken"],
-    serverCreateModal: ["Server name cannot be blank"],
+    serverCreateModal: ["Server name cannot be blank", "Server name already exists"],
     joinServerModal: ["Server link cannot be blank"],
-    createTextChannelModal: ["Channel name cannot be blank", "Channel name already exists"],
-    createVoiceChannelModal: ["Channel name cannot be blank", "Channel name already exists"]
+    createTextChannelModal: ["Channel name cannot be blank", "Channel name already exists"]
   },
   session: { currentUserId: 4 }
 }

@@ -9,13 +9,12 @@
       2: {
         id: 2,
         ownerId: 7,
-        serverName: "direct_uid_4_7_21"
+        serverName: "@home"
       },
       3: {
         id: 3,
         owner_id: 4,
-        server_name: "Noisy Meditation",
-        is_direct: false
+        server_name: "Noisy Meditation"
       }
     },
     channels: {

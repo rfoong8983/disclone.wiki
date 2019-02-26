@@ -3,7 +3,7 @@ Disclone, a Discord clone, is a VOIP (Voice over Internet Protocol) service that
 
 ## 1. Hosting on Heroku (02/26/19)
  
-## 2. New account creation, login, and guest/demo login (02/27/19, 3 days)
+## 2. New account creation, login, and guest/demo login (02/27/19, 2 days)
  * Splash page has link to demo the chat-app, sign-up/sign-in
  * Users can sign-up, sign-in, and sign-out
  * Users can use demo-login to experience the site
@@ -27,8 +27,20 @@ Disclone, a Discord clone, is a VOIP (Voice over Internet Protocol) service that
  * Adequate and appropriate seeds to demonstrate feature
  * Adequate styling
 
-## 5. Display profile page and individual server pages (03/08/19, 2 days)
- * Logged-in users can view their main profile page which include direct-message channels and users subscribed to the same servers
- * Logged-in users can view the servers they are subscribed to as well as channels within said servers
+## 5. Live Chat (03/08/19, 2 days)
+ * Logged-in users can send messages within channels
+ * Smooth, bug-free navigation between front-end routes to swap between channels
+ * Use Create (CRUD function) to persist new messages to back-end
+ * Use Read (CRUD function) to query relevant messages and display within a selected channel that a logged-in user has navigated to
+ * Adequate and appropriate seeds to demonstrate feature
+ * Adequate styling
+
+## 6. Direct Messaging (03/09/19 1 day)
+ * Logged-in users can send "direct messages" within private channels in their "home server"
+ * Smooth, bug-free navigation between front-end routes to swap between private channels
+ * Use Create (CRUD function) to persist new messages to back-end
+ * Use Read (CRUD function) to query relevant messages and display within a selected private channel within a logged-in user's "home server"
+ * Adequate and appropriate seeds to demonstrate feature
+ * Adequate styling
 
 ## 6. Production README (03/09/19, 0.5 days)

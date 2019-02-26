@@ -39,7 +39,7 @@ index on `alias`, unique: true
 
 index on `session_token`
 
-## `Channel Subscriptions`
+## `Server Subscriptions`
 |       `column`       |       `data_type`       |       `details`       |
 | -------------------- | ----------------------- | --------------------- |
 | id                   |    integer              | not null, Primary Key |
@@ -50,7 +50,11 @@ Foreign Key: `server_id` maps to `Servers` table
 
 Foreign Key: `user_id` maps to `Users` table
 
-## `Server Subscriptions`
+index on `server_id`
+
+index on `user_id`
+
+## `Channel Subscriptions`
 |       `column`       |       `data_type`       |       `details`       |
 | -------------------- | ----------------------- | --------------------- |
 | id                   |    integer              | not null, Primary Key |
@@ -60,6 +64,10 @@ Foreign Key: `user_id` maps to `Users` table
 Foreign Key: `channel_id` maps to `Channels` table
 
 Foreign Key: `user_id` maps to `Users` table
+
+index on `channel_id`
+
+index on `user_id`
 
 ## `Messages`
 |      `column`      |      `data_type`      |      `details`      |

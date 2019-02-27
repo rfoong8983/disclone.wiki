@@ -26,12 +26,12 @@ index on `channel_name`
 |      `column`      |      `data_type`      |     `details`      |
 | -------------------- | ----------------------- | --------------------- |
 | id                   |    integer              | not null, Primary Key
-| alias                | varchar(40)             | not null, index: true, unique
-| username             | varchar(40)             | not null, index: true, unique
+| username                | varchar(40)             | not null, index: true, unique
+| email             | varchar(40)             | not null, index: true, unique
 | pw_digest            | varchar(40)             | not null
 | session_token        | varchar(255)            | not null, index: true
 
-index on `username`, `alias`, unique: true
+index on `email`, `username`, unique: true
 
 index on `alias`, unique: true
 

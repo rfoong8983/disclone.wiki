@@ -42,17 +42,17 @@
     users: {
       4: {
         id: 4,
-        alias: "Ryn",
-        username: "bakhlava"
+        email: "bakhlava@gmail.com",
+        username: "Ryn"
       },
       7: {
         id: 7,
-        alias: "Freelancer",
+        email: "freelancer@gmail.com",
         username: "Freelancer"
       },
       21: {
         id: 21,
-        alias: "ZOTKYLE",
+        email: "zotkyle@gmail.com",
         username: "ZOTKYLE"
       }
     },
@@ -84,7 +84,7 @@
     currentChannelId: 14
   },
   errors: {
-    login: ["Incorrect username/password combination", "Username is already taken"],
+    login: ["Incorrect email/password combination", "email is already taken"],
     serverCreateModal: ["Server name cannot be blank", "Server name already exists"],
     joinServerModal: ["Server link cannot be blank"],
     createTextChannelModal: ["Channel name cannot be blank", "Channel name already exists"]

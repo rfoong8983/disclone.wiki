@@ -43,4 +43,4 @@ Disclone, a Discord clone, is a VOIP (Voice over Internet Protocol) service that
  * Adequate and appropriate seeds to demonstrate feature
  * Adequate styling
 
-## 6. Production README (03/07/19, 0.5 days)
+## 7. Production README (03/07/19, 0.5 days)

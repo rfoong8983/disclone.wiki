@@ -1,5 +1,5 @@
 # MVP List
-Disclone, a Discord clone, is a VOIP (Voice over Internet Protocol) service that allows users to create free servers and form communities around specific topics of interest.
+Disclone, a Discord clone, is a real-time messaging service that allows users to create free servers and form communities around specific topics of interest.
  
 ## 1. New account creation, login, and guest/demo login (02/26/19, 2 days)
  * Splash page has link to demo the chat-app, sign-up/sign-in
